@@ -1,0 +1,15 @@
+com\comfyui\video\model\VideoGenerationResult$Status.class
+com\comfyui\video\Main.class
+com\comfyui\video\model\VideoGenerationRequest$Builder.class
+com\comfyui\video\ComfyUIConfig.class
+com\comfyui\video\model\PromptResponse.class
+com\comfyui\video\model\VideoGenerationResult$1.class
+com\comfyui\video\client\ComfyUIWebSocketClient.class
+com\comfyui\video\client\ComfyUIClient.class
+com\comfyui\video\workflow\WorkflowBuilder.class
+com\comfyui\video\util\BatchVideoGenerator.class
+com\comfyui\video\workflow\WorkflowBuilder$1.class
+com\comfyui\video\model\VideoGenerationRequest$WorkflowType.class
+com\comfyui\video\model\PromptRequest.class
+com\comfyui\video\model\VideoGenerationRequest.class
+com\comfyui\video\model\VideoGenerationResult.class

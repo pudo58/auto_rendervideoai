@@ -1,0 +1,5 @@
+2026-05-05 15:45:19 [INFO ] com.comfyui.video.Main - ╔══════════════════════════════════════════╗
+2026-05-05 15:45:19 [INFO ] com.comfyui.video.Main - ║   ComfyUI Video Generator v1.0           ║
+2026-05-05 15:45:19 [INFO ] com.comfyui.video.Main - ╚══════════════════════════════════════════╝
+2026-05-05 15:45:20 [ERROR] com.comfyui.video.Main - ❌ Không thể kết nối ComfyUI tại http://127.0.0.1:8188
+2026-05-05 15:45:20 [ERROR] com.comfyui.video.Main -    Hãy khởi động ComfyUI trước: python main.py --listen
